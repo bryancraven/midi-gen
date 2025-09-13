@@ -1,0 +1,15 @@
+{
+  "agents": {
+    "midi-generator": {
+      "description": "Generate MIDI music files in various genres",
+      "command": "python3 midi_agent.py",
+      "workingDirectory": "/Users/bryanc/code/midicc",
+      "environment": {
+        "CLAUDE_CODE_AGENT": "true",
+        "PYTHONPATH": "/Users/bryanc/code/midicc"
+      }
+    }
+  },
+  "hooks": {},
+  "commands": {}
+}

@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Virtual Environment
+bin/
+include/
+lib/
+lib64/
+share/
+pyvenv.cfg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Generated files from the agent
+*.mid
+*.midi
+*_generator.py
+*_music.py
+*_melody.py
+*_composition.py
+
+# Environment variables
+.env
+.env.local
+
+# Claude settings (keep only what's needed)
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Documentation drafts
+music21_*.md
+pyhtonsdkcc.md
+ccpythonsdk.md
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
